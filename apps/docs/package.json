@@ -11,11 +11,11 @@
   "dependencies": {
     "@repo/tailwind-config": "workspace:*",
     "@repo/ui": "workspace:*",
-    "fumadocs-core": "^16.17.9",
-    "fumadocs-mdx": "^15.4.10",
-    "fumadocs-ui": "^16.17.9",
-    "lucide-react": "^1.64.0",
-    "next": "16.4.3",
+    "fumadocs-core": "^16.19.7",
+    "fumadocs-mdx": "^15.6.4",
+    "fumadocs-ui": "^16.19.7",
+    "lucide-react": "^1.83.0",
+    "next": "16.4.6",
     "next-themes": "^0.4.6",
     "react": "19.3.1",
     "react-dom": "19.3.1"
@@ -27,7 +27,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9.39.5",
-    "eslint-config-next": "16.4.3",
+    "eslint-config-next": "16.4.6",
     "tailwindcss": "^4",
     "typescript": "^6.0.3"
   }
